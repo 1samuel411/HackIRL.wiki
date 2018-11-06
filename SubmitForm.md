@@ -30,7 +30,6 @@ lon [float]
 ### Success:
 ```
 "Success"
-}
 ```
 
 ### Failure/Error:
