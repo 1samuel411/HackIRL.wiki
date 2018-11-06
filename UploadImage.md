@@ -6,7 +6,7 @@
 Uploads an image to our storage servers and returns the url to the image.
 
 ## Request Types
-**GET** | **POST**
+**POST**
 
 ## Parameters
 ### Required: 
