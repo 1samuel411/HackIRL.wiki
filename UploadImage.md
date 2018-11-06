@@ -25,5 +25,5 @@ Uploads an image to our storage servers and returns the url to the image.
 
 ```
 
-##Notes
+## Notes
 11/5/18: No notes.
