@@ -19,6 +19,8 @@ severity [int]
 lat [float]
 lon [float]
 ```
+* _imageURL is the url on our storage server where the image was uploaded_
+* _type, animalType, and severity are all integer enum references_
 * _Lat is the user's latitude_
 * _Lon is the user's longitude_
 
