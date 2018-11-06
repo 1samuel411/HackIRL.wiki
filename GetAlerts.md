@@ -17,12 +17,12 @@ lon [float]
 * _Lat is the user's latitude_
 * _Lon is the user's longitude_
 
-##Response
-###Example
+## Response
+### Example
 ```
-/Protest/Find?index=0
+/API/GetAlerts?lat=40.549&lon=50.24
 ```
-###Success:
+### Success:
 ```
 json {
 [
@@ -57,17 +57,9 @@ json {
 }
 ```
 
-###Failure/Error:
-```
-json {
-    "error": [error message]
-}
+### Failure/Error:
 ```
 
-##Errors
-Possible errors include,
-```
-Invalid request
 ```
 
 ##Notes
